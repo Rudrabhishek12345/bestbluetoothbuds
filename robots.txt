@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://bestbluetoothbuds.example/sitemap.xml
